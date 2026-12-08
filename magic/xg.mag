@@ -1,0 +1,49 @@
+magic
+tech scmos
+timestamp 1796721348
+<< checkpaint >>
+rect -73 -67 215 121
+<< metal1 >>
+rect 0 48 142 52
+rect 0 0 142 4
+<< m2contact >>
+rect 64 36 69 41
+rect 136 36 141 41
+rect 100 18 105 23
+rect 28 11 33 16
+<< metal2 >>
+rect 21 38 64 41
+rect 21 32 24 38
+rect 69 38 96 41
+rect 93 32 96 38
+rect 56 28 88 31
+rect 85 23 88 28
+rect 12 20 53 23
+rect 105 19 125 22
+rect 28 9 33 11
+rect 129 9 132 27
+rect 28 6 132 9
+use nand2  nand2_3
+timestamp 1796721237
+transform 1 0 108 0 1 0
+box -6 0 40 54
+use nand2  nand2_2
+timestamp 1796721237
+transform 1 0 72 0 1 0
+box -6 0 40 54
+use nand2  nand2_1
+timestamp 1796721237
+transform 1 0 36 0 1 0
+box -6 0 40 54
+use nand2  nand2_0
+timestamp 1796721237
+transform 1 0 0 0 1 0
+box -6 0 40 54
+<< labels >>
+rlabel metal1 1 1 3 3 0 gnd
+rlabel metal1 1 49 3 51 0 vdd
+rlabel metal2 30 21 32 22 0 a
+rlabel metal2 70 28 72 30 0 b
+rlabel metal2 40 38 42 40 0 m
+rlabel metal2 137 37 140 40 0 p
+<< end >>

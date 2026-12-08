@@ -1,0 +1,12 @@
+# not part of the repo
+report/
+sim/
+
+# generated files
+*.ext
+*.idx
+*.aux
+*.log
+*.out
+*.toc
+work/

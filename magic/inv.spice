@@ -1,0 +1,17 @@
+* NGSPICE file created from inv.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 y a vdd vdd pfet w=12 l=2
++  ad=108 pd=42 as=60 ps=34
+M1001 y a gnd Gnd nfet w=6 l=2
++  ad=58 pd=32 as=30 ps=22
+C0 gnd a 0.06fF
+C1 a vdd 0.13fF
+C2 y a 0.07fF
+C3 gnd y 0.07fF
+C4 y vdd 0.06fF
+C5 gnd Gnd 0.04fF
+C6 y Gnd 0.06fF
+C7 a Gnd 0.26fF
+C8 vdd Gnd 1.00fF

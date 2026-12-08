@@ -1,0 +1,26 @@
+* NGSPICE file created from nand2.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 a_15_4# i1 gnd Gnd nfet w=6 l=2
++  ad=36 pd=24 as=42 ps=26
+M1001 y i1 vdd vdd pfet w=10 l=2
++  ad=64 pd=34 as=120 ps=64
+M1002 y i0 a_15_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1003 vdd i0 y vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 i1 i0 0.14fF
+C1 vdd i0 0.17fF
+C2 gnd y 0.06fF
+C3 i1 gnd 0.06fF
+C4 vdd y 0.19fF
+C5 vdd i1 0.13fF
+C6 i0 y 0.19fF
+C7 a_15_4# gnd 0.01fF
+C8 i0 gnd 0.06fF
+C9 gnd Gnd 0.07fF
+C10 y Gnd 0.07fF
+C11 i0 Gnd 0.24fF
+C12 i1 Gnd 0.28fF
+C13 vdd Gnd 1.06fF

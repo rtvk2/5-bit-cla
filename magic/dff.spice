@@ -1,0 +1,55 @@
+* NGSPICE file created from dff.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 a_90_4# a_47_36# vdd vdd pfet w=12 l=2
++  ad=120 pd=44 as=264 ps=140
+M1001 a_80_4# clk gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=120 ps=88
+M1002 a_90_4# a_47_36# a_80_4# Gnd nfet w=6 l=2
++  ad=64 pd=34 as=0 ps=0
+M1003 q a_90_4# gnd Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1004 a_25_4# d gnd Gnd nfet w=6 l=2
++  ad=70 pd=36 as=0 ps=0
+M1005 a_47_36# clk vdd vdd pfet w=12 l=2
++  ad=120 pd=44 as=0 ps=0
+M1006 q a_90_4# vdd vdd pfet w=12 l=2
++  ad=108 pd=42 as=0 ps=0
+M1007 a_25_4# d a_15_36# vdd pfet w=12 l=2
++  ad=132 pd=46 as=96 ps=40
+M1008 a_47_4# clk gnd Gnd nfet w=6 l=2
++  ad=66 pd=34 as=0 ps=0
+M1009 a_47_36# a_25_4# a_47_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1010 a_15_36# clk vdd vdd pfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 gnd a_47_36# 0.14fF
+C1 vdd a_90_4# 0.20fF
+C2 vdd d 0.13fF
+C3 a_47_36# clk 0.11fF
+C4 d a_25_4# 0.05fF
+C5 gnd a_25_4# 0.14fF
+C6 a_90_4# q 0.07fF
+C7 clk vdd 0.46fF
+C8 gnd a_47_4# 0.01fF
+C9 gnd q 0.06fF
+C10 clk a_25_4# 0.16fF
+C11 gnd a_90_4# 0.14fF
+C12 a_47_36# vdd 0.65fF
+C13 gnd d 0.06fF
+C14 gnd a_80_4# 0.01fF
+C15 a_47_36# a_25_4# 0.07fF
+C16 clk d 0.05fF
+C17 gnd clk 0.19fF
+C18 vdd a_25_4# 0.26fF
+C19 vdd q 0.06fF
+C20 vdd a_15_36# 0.01fF
+C21 a_47_36# a_90_4# 0.06fF
+C22 q Gnd 0.06fF
+C23 a_90_4# Gnd 0.45fF
+C24 gnd Gnd 0.09fF
+C25 a_47_36# Gnd 0.23fF
+C26 d Gnd 0.26fF
+C27 clk Gnd 0.42fF
+C28 vdd Gnd 3.36fF

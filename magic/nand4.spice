@@ -1,0 +1,46 @@
+* NGSPICE file created from nand4.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 y i1 vdd vdd pfet w=10 l=2
++  ad=128 pd=68 as=180 ps=96
+M1001 a_31_4# i1 a_23_4# Gnd nfet w=10 l=2
++  ad=60 pd=32 as=60 ps=32
+M1002 a_15_4# i3 gnd Gnd nfet w=10 l=2
++  ad=60 pd=32 as=70 ps=34
+M1003 y i3 vdd vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 y i0 a_31_4# Gnd nfet w=10 l=2
++  ad=90 pd=38 as=0 ps=0
+M1005 a_23_4# i2 a_15_4# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 vdd i0 y vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 vdd i2 y vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 gnd i2 0.06fF
+C1 i0 vdd 0.17fF
+C2 y i1 0.08fF
+C3 vdd i3 0.13fF
+C4 y gnd 0.06fF
+C5 y i2 0.12fF
+C6 vdd i1 0.13fF
+C7 vdd i2 0.17fF
+C8 y vdd 0.35fF
+C9 gnd a_23_4# 0.01fF
+C10 gnd a_31_4# 0.01fF
+C11 i0 i1 0.13fF
+C12 gnd i0 0.06fF
+C13 gnd i3 0.06fF
+C14 i3 i2 0.13fF
+C15 y i0 0.19fF
+C16 gnd a_15_4# 0.01fF
+C17 gnd i1 0.06fF
+C18 i1 i2 0.13fF
+C19 gnd Gnd 0.10fF
+C20 y Gnd 0.06fF
+C21 i0 Gnd 0.21fF
+C22 i1 Gnd 0.25fF
+C23 i2 Gnd 0.21fF
+C24 i3 Gnd 0.25fF
+C25 vdd Gnd 1.43fF

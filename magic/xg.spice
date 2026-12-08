@@ -1,0 +1,72 @@
+* NGSPICE file created from xg.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 nand2_0/a_15_4# a gnd Gnd nfet w=6 l=2
++  ad=36 pd=24 as=168 ps=104
+M1001 nand2_0/y a vdd vdd pfet w=10 l=2
++  ad=64 pd=34 as=480 ps=256
+M1002 nand2_0/y m nand2_0/a_15_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1003 vdd m nand2_0/y vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 nand2_1/a_15_4# a gnd Gnd nfet w=6 l=2
++  ad=36 pd=24 as=0 ps=0
+M1005 m a vdd vdd pfet w=10 l=2
++  ad=64 pd=34 as=0 ps=0
+M1006 m b nand2_1/a_15_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1007 vdd b m vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 nand2_2/a_15_4# b gnd Gnd nfet w=6 l=2
++  ad=36 pd=24 as=0 ps=0
+M1009 nand2_2/y b vdd vdd pfet w=10 l=2
++  ad=64 pd=34 as=0 ps=0
+M1010 nand2_2/y m nand2_2/a_15_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1011 vdd m nand2_2/y vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 nand2_3/a_15_4# nand2_2/y gnd Gnd nfet w=6 l=2
++  ad=36 pd=24 as=0 ps=0
+M1013 p nand2_2/y vdd vdd pfet w=10 l=2
++  ad=64 pd=34 as=0 ps=0
+M1014 p nand2_0/y nand2_3/a_15_4# Gnd nfet w=6 l=2
++  ad=58 pd=32 as=0 ps=0
+M1015 vdd nand2_0/y p vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 gnd nand2_0/y 0.53fF
+C1 p vdd 0.26fF
+C2 m vdd 0.94fF
+C3 gnd b 0.13fF
+C4 a m 0.16fF
+C5 gnd p 0.06fF
+C6 gnd m 0.19fF
+C7 b nand2_0/y 0.01fF
+C8 nand2_2/y vdd 0.32fF
+C9 gnd nand2_1/a_15_4# 0.01fF
+C10 p nand2_0/y 0.19fF
+C11 m nand2_0/y 0.36fF
+C12 a vdd 0.27fF
+C13 gnd nand2_2/y 0.13fF
+C14 nand2_0/y nand2_1/a_15_4# 0.01fF
+C15 m b 0.47fF
+C16 gnd nand2_0/a_15_4# 0.01fF
+C17 gnd nand2_3/a_15_4# 0.01fF
+C18 gnd a 0.13fF
+C19 nand2_2/y nand2_0/y 0.23fF
+C20 gnd nand2_2/a_15_4# 0.01fF
+C21 vdd nand2_0/y 0.36fF
+C22 nand2_0/y nand2_3/a_15_4# 0.01fF
+C23 a nand2_0/y 0.09fF
+C24 vdd b 0.42fF
+C25 nand2_2/a_15_4# nand2_0/y 0.01fF
+C26 a b 0.14fF
+C27 m nand2_2/y 0.21fF
+C28 p Gnd 0.14fF
+C29 vdd Gnd 4.72fF
+C30 gnd Gnd 0.52fF
+C31 nand2_2/y Gnd 0.29fF
+C32 m Gnd 1.04fF
+C33 b Gnd 0.95fF
+C34 a Gnd 1.03fF
+C35 nand2_0/y Gnd 0.62fF

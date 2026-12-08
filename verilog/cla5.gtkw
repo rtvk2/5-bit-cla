@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer v3.3
+[*]
+[dumpfile] "cla5_short.vcd"
+[timestart] 0
+[size] 1000 290
+[pos] 0 0
+*-14.800000 100000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] cla5_tb.
+[sst_width] 120
+[signals_width] 110
+[sst_expanded] 0
+[sst_vpaned_height] 60
+@22
+cla5_tb.a[4:0]
+cla5_tb.b[4:0]
+@28
+cla5_tb.clk
+cla5_tb.cout
+@22
+cla5_tb.s[4:0]
+[pattern_trace] 1
+[pattern_trace] 0
