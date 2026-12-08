@@ -1,5 +1,6 @@
 # not part of the repo
-report/
+report/*
+!report/report.pdf
 sim/
 
 # generated files
